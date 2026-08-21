@@ -1,0 +1,167 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Stack",
+    "contact": "Contact"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "theme": "Switch theme",
+    "lang": "Switch language",
+    "menu": "Open menu"
+  },
+  "hero": {
+    "role": "Full Stack Developer",
+    "title": "I build systems that hold up in production.",
+    "lede": "I develop web applications end to end with Laravel, Vue and React. My work lives in real systems: multi-company point of sale, certification platforms and payroll modules that people use every day.",
+    "available": "Open to new opportunities",
+    "unavailable": "Not available right now",
+    "ctaProjects": "See projects",
+    "ctaContact": "Get in touch",
+    "cv": "Download CV"
+  },
+  "about": {
+    "eyebrow": "who i am",
+    "title": "About me",
+    "p1": "I'm a full stack developer based in Costa Rica. My day to day is maintaining and growing systems that are already live: adding modules without breaking what works, chasing bugs that only show up with real data, and leaving the code in a state the next person can work with.",
+    "p2": "Most of my experience is with Laravel and Vue on relational databases, including Costa Rica specific requirements such as electronic invoicing and payroll calculation under local labor law. I also work with React, TypeScript, Python and Power BI.",
+    "p3": "I studied Business Informatics at the University of Costa Rica. Away from the keyboard I'm usually on a bike or playing something strategic.",
+    "factsTitle": "At a glance",
+    "facts": {
+      "role": "Current role",
+      "roleValue": "Full Stack Developer",
+      "focus": "Focus",
+      "focusValue": "Laravel · Vue · React",
+      "location": "Location",
+      "languages": "Languages",
+      "languagesValue": "Spanish (native) · English (professional)"
+    }
+  },
+  "experience": {
+    "eyebrow": "track record",
+    "title": "Experience",
+    "present": "Current",
+    "educationTitle": "Education",
+    "items": {
+      "mcw": {
+        "role": "Full Stack Developer",
+        "company": "MCW Digital",
+        "bullets": [
+          "I build and maintain production systems for clients in retail, services and environmental certification.",
+          "Shipped full modules from scratch: offline point of sale, payroll, attendance tracking and commission management.",
+          "I work end to end: data model, API, interface, deployment and ongoing support."
+        ]
+      },
+      "sibo": {
+        "role": "Software Developer",
+        "company": "Sibo Soft",
+        "bullets": [
+          "Built web features and maintained existing applications.",
+          "Handled technical support and resolved user-reported incidents."
+        ]
+      },
+      "amazon": {
+        "role": "Investigation Specialist",
+        "company": "Amazon",
+        "bullets": [
+          "Analyzed and investigated cases against strict quality and response-time standards.",
+          "Wrote in English daily in an international corporate environment."
+        ]
+      }
+    },
+    "education": {
+      "ucr": {
+        "degree": "B.Sc. in Business Informatics",
+        "school": "University of Costa Rica"
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "selected work",
+    "title": "Projects",
+    "lede": "Client projects are under NDA: I share the scope and the stack, not the code.",
+    "all": "All",
+    "confidential": "Private code",
+    "confidentialNote": "No public repository, per client agreement.",
+    "repo": "Code",
+    "demo": "Demo",
+    "empty": "No project matches that filter yet.",
+    "clear": "Clear filters",
+    "kind": {
+      "work": "Professional",
+      "academic": "Academic",
+      "personal": "Personal"
+    },
+    "items": {
+      "pos-multitenant": {
+        "title": "Multi-company point of sale",
+        "summary": "Sales and inventory system serving several companies and branches from one installation, with checkout, invoicing and reporting.",
+        "highlights": [
+          "Offline mode with Service Workers and IndexedDB: the register keeps selling without internet and syncs on reconnect.",
+          "Payroll module that calculates deductions under Costa Rican labor law.",
+          "Granular roles and permissions across fifteen distinct user profiles."
+        ]
+      },
+      "certificacion-ambiental": {
+        "title": "Environmental certification platform",
+        "summary": "Application where organizations fill in environmental assessment forms by category and generate their official reports.",
+        "highlights": [
+          "Dynamic forms configurable per certification type without touching code.",
+          "PDF export with embedded images in the official format.",
+          "Admin panel to review and compare each organization's submissions."
+        ]
+      },
+      "gestion-tickets": {
+        "title": "Email-driven ticket management",
+        "summary": "System that turns incoming email into tickets, classifies them by domain and routes them to the right team.",
+        "highlights": [
+          "Inbox reading over IMAP with automatic classification by domain group.",
+          "Word, Excel and PDF attachments handled directly from the ticket."
+        ]
+      },
+      "bi-chatbot": {
+        "title": "Sales analysis chatbot",
+        "summary": "Academic project: a Python assistant that answers questions about a sales dataset using statistics and prediction models.",
+        "highlights": [
+          "Outlier detection and trend visualization with pandas and Matplotlib.",
+          "Prediction with linear regression and Random Forest, comparing both."
+        ]
+      },
+      "powerbi-dashboard": {
+        "title": "Business intelligence dashboard",
+        "summary": "Academic project: a Power BI dashboard with DAX measures covering aggregation, filters, relationships and time intelligence.",
+        "highlights": [
+          "Star schema data model with relationships and a calendar table.",
+          "Year-over-year comparison and running totals by period."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "toolset",
+    "title": "Stack",
+    "lede": "What I reach for most often. Anything else I pick up when the project asks for it.",
+    "groups": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "data": "Data",
+      "tools": "Tooling"
+    }
+  },
+  "contact": {
+    "eyebrow": "say hello",
+    "title": "Contact",
+    "lede": "A role, a project or a technical question? Send me a message and I'll reply.",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "copy": "Copy email",
+    "copied": "Email copied"
+  },
+  "footer": {
+    "built": "Built with React, TypeScript and Tailwind. Source on GitHub.",
+    "rights": "All rights reserved."
+  }
+}

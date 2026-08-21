@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Paleta — un solo acento (jade) + ámbar reservado para "confidencial" */
+  --color-ink-900: #0b1220;
+  --color-ink-800: #111b2e;
+  --color-ink-700: #1b2740;
+  --color-ink-600: #2a3a58;
+  --color-paper: #f4f6f9;
+  --color-paper-card: #ffffff;
+  --color-line: #dfe4ec;
+  --color-jade: #00a28a;
+  --color-jade-bright: #17c9ab;
+  --color-amber: #d99423;
+  --color-body: #101826;
+  --color-muted: #5b6879;
+  --color-body-inv: #e7ebf3;
+  --color-muted-inv: #8d9aae;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-paper text-body font-sans antialiased;
+    @apply dark:bg-ink-900 dark:text-body-inv;
+  }
+  ::selection { @apply bg-jade/25; }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-jade dark:outline-jade-bright;
+  }
+}
+
+@layer components {
+  /* Elemento firma: la retícula técnica del hero */
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, currentColor 1px, transparent 1px),
+      linear-gradient(to bottom, currentColor 1px, transparent 1px);
+    background-size: 72px 72px;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

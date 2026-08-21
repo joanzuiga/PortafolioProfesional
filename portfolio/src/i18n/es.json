@@ -1,0 +1,167 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Stack",
+    "contact": "Contacto"
+  },
+  "a11y": {
+    "skip": "Saltar al contenido",
+    "theme": "Cambiar tema",
+    "lang": "Cambiar idioma",
+    "menu": "Abrir menú"
+  },
+  "hero": {
+    "role": "Full Stack Developer",
+    "title": "Construyo sistemas que aguantan producción.",
+    "lede": "Desarrollo aplicaciones web de punta a punta con Laravel, Vue y React. Trabajo sobre sistemas reales: puntos de venta multi-empresa, plataformas de certificación y módulos de planilla que usan personas todos los días.",
+    "available": "Disponible para nuevas oportunidades",
+    "unavailable": "No disponible por ahora",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Escribirme",
+    "cv": "Descargar CV"
+  },
+  "about": {
+    "eyebrow": "quién soy",
+    "title": "Sobre mí",
+    "p1": "Soy desarrollador full stack en Costa Rica. Mi día a día es mantener y hacer crecer sistemas que ya están en producción: agregar módulos sin romper lo que funciona, perseguir bugs que solo aparecen con datos reales y dejar el código en un estado en el que la próxima persona pueda trabajar.",
+    "p2": "La mayor parte de mi experiencia es con Laravel y Vue sobre bases de datos relacionales, incluyendo requisitos propios de Costa Rica como facturación electrónica y cálculo de planilla según la legislación laboral. También trabajo con React, TypeScript, Python y Power BI.",
+    "p3": "Estudié Informática Empresarial en la Universidad de Costa Rica. Fuera del teclado ando en bicicleta o jugando algo de estrategia.",
+    "factsTitle": "En corto",
+    "facts": {
+      "role": "Rol actual",
+      "roleValue": "Full Stack Developer",
+      "focus": "Enfoque",
+      "focusValue": "Laravel · Vue · React",
+      "location": "Ubicación",
+      "languages": "Idiomas",
+      "languagesValue": "Español (nativo) · Inglés (profesional)"
+    }
+  },
+  "experience": {
+    "eyebrow": "trayectoria",
+    "title": "Experiencia",
+    "present": "Actual",
+    "educationTitle": "Educación",
+    "items": {
+      "mcw": {
+        "role": "Full Stack Developer",
+        "company": "MCW Digital",
+        "bullets": [
+          "Desarrollo y mantengo sistemas en producción para clientes de retail, servicios y certificación ambiental.",
+          "Implementé módulos completos de cero: punto de venta offline, planilla, control de asistencia y gestión de comisiones.",
+          "Trabajo end to end: modelo de datos, API, interfaz, despliegue y soporte posterior."
+        ]
+      },
+      "sibo": {
+        "role": "Desarrollador de Software",
+        "company": "Sibo Soft",
+        "bullets": [
+          "Desarrollo de funcionalidades web y mantenimiento de aplicaciones existentes.",
+          "Soporte técnico y resolución de incidencias reportadas por usuarios."
+        ]
+      },
+      "amazon": {
+        "role": "Investigation Specialist",
+        "company": "Amazon",
+        "bullets": [
+          "Análisis e investigación de casos con criterios de calidad y tiempos de respuesta estrictos.",
+          "Comunicación escrita en inglés en un entorno corporativo internacional."
+        ]
+      }
+    },
+    "education": {
+      "ucr": {
+        "degree": "Bachillerato en Informática Empresarial",
+        "school": "Universidad de Costa Rica"
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "trabajo seleccionado",
+    "title": "Proyectos",
+    "lede": "Los proyectos de trabajo están bajo acuerdo de confidencialidad: comparto el alcance y el stack, no el código.",
+    "all": "Todo",
+    "confidential": "Código privado",
+    "confidentialNote": "Sin repositorio público por acuerdo con el cliente.",
+    "repo": "Código",
+    "demo": "Demo",
+    "empty": "Ningún proyecto usa ese filtro todavía.",
+    "clear": "Limpiar filtros",
+    "kind": {
+      "work": "Profesional",
+      "academic": "Académico",
+      "personal": "Personal"
+    },
+    "items": {
+      "pos-multitenant": {
+        "title": "Punto de venta multi-empresa",
+        "summary": "Sistema de venta e inventario para varias empresas y sucursales sobre una misma instalación, con caja, facturación e informes.",
+        "highlights": [
+          "Modo offline con Service Workers e IndexedDB: la caja sigue vendiendo sin internet y sincroniza al reconectar.",
+          "Módulo de planilla con cálculo de deducciones según la legislación laboral costarricense.",
+          "Roles y permisos granulares para quince perfiles distintos de usuario."
+        ]
+      },
+      "certificacion-ambiental": {
+        "title": "Plataforma de certificación ambiental",
+        "summary": "Aplicación donde organizaciones llenan formularios de evaluación ambiental por categoría y generan sus reportes oficiales.",
+        "highlights": [
+          "Formularios dinámicos configurables por tipo de certificación sin tocar código.",
+          "Exportación a PDF con imágenes embebidas y formato oficial.",
+          "Panel administrativo para revisar y comparar los envíos de cada organización."
+        ]
+      },
+      "gestion-tickets": {
+        "title": "Gestión de tickets por correo",
+        "summary": "Sistema que convierte correos entrantes en tickets, los clasifica por dominio y los asigna al equipo correspondiente.",
+        "highlights": [
+          "Lectura de bandeja por IMAP y clasificación automática por grupos de dominio.",
+          "Adjuntos de Word, Excel y PDF manejados directo desde el ticket."
+        ]
+      },
+      "bi-chatbot": {
+        "title": "Chatbot de análisis de ventas",
+        "summary": "Proyecto académico: un asistente en Python que responde preguntas sobre un set de ventas con estadística y modelos de predicción.",
+        "highlights": [
+          "Detección de valores atípicos y visualización de tendencias con pandas y Matplotlib.",
+          "Predicción con regresión lineal y Random Forest comparando resultados."
+        ]
+      },
+      "powerbi-dashboard": {
+        "title": "Tablero de inteligencia de negocios",
+        "summary": "Proyecto académico: tablero de Power BI con medidas DAX sobre agregación, filtros, relaciones e inteligencia de tiempo.",
+        "highlights": [
+          "Modelo de datos en estrella con relaciones y tabla de calendario.",
+          "Medidas de comparación interanual y acumulados por período."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "herramientas",
+    "title": "Stack",
+    "lede": "Lo que uso con frecuencia. En negrita mental: lo demás lo aprendo si el proyecto lo pide.",
+    "groups": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "data": "Datos",
+      "tools": "Herramientas"
+    }
+  },
+  "contact": {
+    "eyebrow": "hablemos",
+    "title": "Contacto",
+    "lede": "¿Una vacante, un proyecto o una pregunta técnica? Escribime y respondo.",
+    "email": "Correo",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "copy": "Copiar correo",
+    "copied": "Correo copiado"
+  },
+  "footer": {
+    "built": "Hecho con React, TypeScript y Tailwind. Código abierto en GitHub.",
+    "rights": "Todos los derechos reservados."
+  }
+}
