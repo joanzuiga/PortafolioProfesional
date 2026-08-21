@@ -6,5 +6,5 @@ import tailwindcss from '@tailwindcss/vite'
 // Si usás un repo normal (ej. "portfolio"), cambiá a base: '/portfolio/'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/',
+  base: '/PortafolioProfesional/',
 })
