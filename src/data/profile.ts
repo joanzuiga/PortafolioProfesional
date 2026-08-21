@@ -1,13 +1,14 @@
-// ─── Editá este archivo con tus datos reales ────────────────────────────────
 export const profile = {
-  name: 'Joan', // TODO: agregá tu apellido
+  name: 'Joan Zuñiga Rodriguez',
   location: 'Guápiles, Limón, Costa Rica',
   timezone: 'UTC-6',
-  email: 'tucorreo@ejemplo.com', // TODO
-  github: 'https://github.com/tuusuario', // TODO
-  linkedin: 'https://linkedin.com/in/tuusuario', // TODO
-  /** Poné el PDF en /public/cv.pdf y dejá esta ruta, o borrala para ocultar el botón */
-  cv: '/cv.pdf',
-  /** Se muestra como punto verde en el hero */
+  email: 'joanzuiga96@gmail.com',
+  github: 'https://github.com/joanzuiga',
+  linkedin: 'https://linkedin.com/in/joanzuniga',
+  // Un PDF por idioma, los dos viven en public/. Vaciar el valor oculta el botón.
+  cv: {
+    es: 'cv-es.pdf',
+    en: 'cv-en.pdf',
+  },
   availableForWork: true,
 }

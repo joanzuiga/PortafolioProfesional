@@ -2,11 +2,14 @@ import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import Section from './Section'
 import { projects } from '../data/projects'
+import { useList } from '../hooks/useList'
 import type { Project } from '../types'
 
 function Card({ project }: { project: Project }) {
   const { t } = useTranslation()
   const base = `projects.items.${project.id}`
+  const highlights = useList(`${base}.highlights`)
+  const hasLinks = project.confidential || Boolean(project.repo || project.demo)
 
   return (
     <article
@@ -29,10 +32,10 @@ function Card({ project }: { project: Project }) {
       <p className="mt-2 text-sm text-muted dark:text-muted-inv">{t(`${base}.summary`)}</p>
 
       <ul className="mt-4 space-y-2 text-sm text-muted dark:text-muted-inv">
-        {Array.from({ length: project.highlights }, (_, i) => (
-          <li key={i} className="flex gap-2.5">
+        {highlights.map((highlight) => (
+          <li key={highlight} className="flex gap-2.5">
             <span aria-hidden="true" className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-jade dark:bg-jade-bright" />
-            {t(`${base}.highlights.${i}`)}
+            {highlight}
           </li>
         ))}
       </ul>
@@ -48,24 +51,26 @@ function Card({ project }: { project: Project }) {
         ))}
       </ul>
 
-      <div className="mt-5 flex items-center gap-4 border-t border-line pt-4 text-sm dark:border-ink-700">
-        {project.confidential ? (
-          <p className="font-mono text-xs text-muted dark:text-muted-inv">{t('projects.confidentialNote')}</p>
-        ) : (
-          <>
-            {project.repo && (
-              <a href={project.repo} target="_blank" rel="noreferrer" className="text-jade underline-offset-4 hover:underline dark:text-jade-bright">
-                {t('projects.repo')} <span aria-hidden="true">↗</span>
-              </a>
-            )}
-            {project.demo && (
-              <a href={project.demo} target="_blank" rel="noreferrer" className="text-jade underline-offset-4 hover:underline dark:text-jade-bright">
-                {t('projects.demo')} <span aria-hidden="true">↗</span>
-              </a>
-            )}
-          </>
-        )}
-      </div>
+      {hasLinks && (
+        <div className="mt-5 flex items-center gap-4 border-t border-line pt-4 text-sm dark:border-ink-700">
+          {project.confidential ? (
+            <p className="font-mono text-xs text-muted dark:text-muted-inv">{t('projects.confidentialNote')}</p>
+          ) : (
+            <>
+              {project.repo && (
+                <a href={project.repo} target="_blank" rel="noreferrer" className="text-jade underline-offset-4 hover:underline dark:text-jade-bright">
+                  {t('projects.repo')} <span aria-hidden="true">↗</span>
+                </a>
+              )}
+              {project.demo && (
+                <a href={project.demo} target="_blank" rel="noreferrer" className="text-jade underline-offset-4 hover:underline dark:text-jade-bright">
+                  {t('projects.demo')} <span aria-hidden="true">↗</span>
+                </a>
+              )}
+            </>
+          )}
+        </div>
+      )}
     </article>
   )
 }

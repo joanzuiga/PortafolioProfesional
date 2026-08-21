@@ -13,11 +13,20 @@ i18n.use(initReactI18next).init({
   interpolation: { escapeValue: false },
 })
 
+/** Título y descripción tienen que seguir al idioma, no quedarse en el del HTML. */
+function syncDocument(lng: string) {
+  document.documentElement.lang = lng
+  document.title = i18n.t('meta.title')
+
+  const description = document.querySelector<HTMLMetaElement>('meta[name="description"]')
+  if (description) description.content = i18n.t('meta.description')
+}
+
 i18n.on('languageChanged', (lng) => {
   localStorage.setItem('lang', lng)
-  document.documentElement.lang = lng
+  syncDocument(lng)
 })
 
-document.documentElement.lang = i18n.language
+syncDocument(i18n.language)
 
 export default i18n

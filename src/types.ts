@@ -7,15 +7,12 @@ export type Project = {
   tech: string[]
   repo?: string
   demo?: string
-  /** Cantidad de viñetas que tiene este proyecto en los archivos de idioma */
-  highlights: number
 }
 
 export type Job = {
   id: string
   period: string
   current?: boolean
-  bullets: number
 }
 
 export type Education = { id: string; period: string }

@@ -2,7 +2,9 @@ import { useTranslation } from 'react-i18next'
 import { profile } from '../data/profile'
 
 export default function Hero() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const cvFile = i18n.language === 'en' ? profile.cv.en : profile.cv.es
+  const cvUrl = cvFile ? import.meta.env.BASE_URL + cvFile : null
 
   return (
     <section id="top" className="relative overflow-hidden py-24 sm:py-32">
@@ -46,10 +48,10 @@ export default function Hero() {
         >
           {t('hero.ctaContact')}
         </a>
-        {profile.cv && (
+        {cvUrl && (
           <a
-            href={profile.cv}
-            download
+            href={cvUrl}
+            download={`CV - ${profile.name}.pdf`}
             className="px-2 py-2.5 text-sm font-medium text-muted underline-offset-4 transition-colors hover:text-jade hover:underline dark:text-muted-inv dark:hover:text-jade-bright"
           >
             {t('hero.cv')}

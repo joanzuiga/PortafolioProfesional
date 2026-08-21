@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "Joan Zuñiga — Full Stack Developer",
+    "description": "Full Stack Developer en Costa Rica. Sistemas en producción con Laravel, Vue y React: punto de venta multi-empresa, planilla y plataformas de certificación."
+  },
   "nav": {
     "about": "Sobre mí",
     "experience": "Experiencia",

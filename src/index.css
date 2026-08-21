@@ -37,7 +37,7 @@
 }
 
 @layer components {
-  /* Elemento firma: la retícula técnica del hero */
+  /* Retícula del fondo del hero */
   .grid-lines {
     background-image:
       linear-gradient(to right, currentColor 1px, transparent 1px),

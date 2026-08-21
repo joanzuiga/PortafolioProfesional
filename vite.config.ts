@@ -2,8 +2,8 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
-// base: '/' funciona si el repo se llama <usuario>.github.io
-// Si usás un repo normal (ej. "portfolio"), cambiá a base: '/portfolio/'
+// El sitio se publica en joanzuiga.github.io/PortafolioProfesional,
+// así que la base tiene que coincidir con el nombre del repo.
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   base: '/PortafolioProfesional/',

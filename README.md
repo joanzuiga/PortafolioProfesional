@@ -1,6 +1,7 @@
 # Portafolio
 
-Sitio personal en React + TypeScript + Tailwind CSS 4, desplegado en GitHub Pages.
+Mi sitio personal. React + TypeScript + Tailwind CSS 4, build con Vite y deploy
+automático a GitHub Pages en https://joanzuiga.github.io/PortafolioProfesional/
 
 ## Correr en local
 
@@ -9,17 +10,22 @@ npm install
 npm run dev
 ```
 
-## Publicar en GitHub Pages
+`npm run build` compila y `npm run preview` sirve el resultado. Como el sitio se
+publica en un subdirectorio, `preview` es la forma de comprobar que las rutas de
+`public/` no se rompen.
 
-1. Creá un repo llamado `TUUSUARIO.github.io` (así el sitio queda en la raíz y no hay que tocar `base`).
-   - Si preferís un repo con otro nombre, cambiá `base: '/'` a `base: '/nombre-del-repo/'` en `vite.config.ts`.
-2. Subí el código a la rama `main`.
-3. En el repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. Cada push a `main` compila y publica solo.
+## Deploy
 
-## Cómo agregar un proyecto
+Cada push a `main` dispara el workflow de `.github/workflows/deploy.yml`, que
+compila y publica `dist/`. En el repo: **Settings → Pages → Source: GitHub Actions**.
 
-1. Agregá un objeto en `src/data/projects.ts`:
+La opción `base` de `vite.config.ts` tiene que ser igual al nombre del repo
+(`/PortafolioProfesional/`). Si el repo cambia de nombre, se cambia ahí también
+o todos los assets quedan apuntando a la raíz del dominio.
+
+## Agregar un proyecto
+
+1. Un objeto en `src/data/projects.ts`:
 
 ```ts
 {
@@ -29,11 +35,10 @@ npm run dev
   confidential: false,     // true = sin enlaces, muestra badge de código privado
   tech: ['React', 'Node'],
   repo: 'https://github.com/...',
-  highlights: 2,           // cuántas viñetas tiene en los archivos de idioma
 }
 ```
 
-2. Agregá sus textos en `src/i18n/es.json` y `src/i18n/en.json`, bajo `projects.items.mi-proyecto`:
+2. Sus textos en `src/i18n/es.json` y `src/i18n/en.json`, bajo `projects.items.mi-proyecto`:
 
 ```json
 "mi-proyecto": {
@@ -43,13 +48,8 @@ npm run dev
 }
 ```
 
+Las viñetas salen del arreglo `highlights`, no hay que contarlas en ningún lado.
 El filtro por tecnología se arma solo con los valores de `tech`.
-
-## Qué editar primero
-
-- `src/data/profile.ts` — nombre, correo, GitHub, LinkedIn, disponibilidad.
-- `public/cv.pdf` — poné tu CV ahí o borrá el campo `cv` del perfil para ocultar el botón.
-- `index.html` — título, descripción y metadatos Open Graph.
 
 ## Estructura
 
@@ -57,6 +57,7 @@ El filtro por tecnología se arma solo con los valores de `tech`.
 src/
   components/   secciones de la página
   data/         contenido (perfil, proyectos, experiencia, stack)
-  hooks/        tema claro/oscuro y animación al hacer scroll
+  hooks/        tema claro/oscuro, animación al hacer scroll, listas de i18n
   i18n/         textos en español e inglés
+public/         archivos servidos tal cual (favicon, imagen de OG, CVs)
 ```

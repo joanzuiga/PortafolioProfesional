@@ -14,7 +14,10 @@ hacer y cómo contactarme.
 - React 18 + TypeScript, build con Vite 5
 - Tailwind CSS 4 (configuración vive en `src/index.css`, **no** hay `tailwind.config.js`)
 - i18n con `react-i18next` (español e inglés)
-- Deploy automático con GitHub Actions a GitHub Pages
+- Deploy automático con GitHub Actions a GitHub Pages, servido bajo el
+  subdirectorio `/PortafolioProfesional/` (ver `base` en `vite.config.ts`).
+  Cualquier ruta a un archivo de `public/` tiene que construirse con
+  `import.meta.env.BASE_URL`, nunca con `/` absoluto.
 
 ## Comandos
 
@@ -56,6 +59,9 @@ npm run lint     # solo chequeo de tipos
   ritmo vertical y el estilo de encabezado (eyebrow en mono con `//`).
 - Animación de entrada: agregar la clase `reveal` al elemento; el hook
   `useReveal` se encarga del resto.
+- Las listas de texto (viñetas de experiencia y de proyectos) se leen del
+  archivo de idioma con el hook `useList`. No se declara la cantidad en ningún
+  lado: se agrega o quita una entrada del arreglo en los dos JSON y ya.
 
 ## Identidad visual
 
@@ -67,10 +73,14 @@ npm run lint     # solo chequeo de tipos
 
 ## Cosas pendientes
 
-- Completar datos reales en `src/data/profile.ts` (correo, GitHub, LinkedIn).
-- Reemplazar las URLs `tuusuario` en `src/data/projects.ts`.
-- Agregar `public/cv.pdf` o quitar el campo `cv` del perfil.
-- Revisar `index.html`: título, descripción y metadatos Open Graph.
+- Agregar `public/cv-es.pdf` y `public/cv-en.pdf`. El hero sirve el que
+  corresponde al idioma activo. Mientras no existan el botón descarga un 404;
+  para ocultarlo se vacía el valor en `cv` dentro de `src/data/profile.ts`.
+- Publicar los repos de los proyectos académicos y ponerles `repo` en
+  `src/data/projects.ts`. Sin ese campo la tarjeta no muestra enlaces.
+- Confirmar el usuario de LinkedIn en `src/data/profile.ts`.
+- Falta código público que un reclutador pueda leer: los tres proyectos de
+  trabajo están bajo NDA.
 
 ## Al terminar un cambio
 
